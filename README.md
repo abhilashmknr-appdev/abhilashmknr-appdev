@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Abhilash
 
-<!--
-**abhilashmknr-appdev/abhilashmknr-appdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an app and full-stack developer focused on building reliable, engaging digital experiences across mobile and web.
 
-Here are some ideas to get you started:
+## Qualifications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Flutter Development
+- Cross-platform mobile application development with **Flutter and Dart**
+- Responsive, modern, and consistent user interfaces
+- State management, API integration, and reusable component architecture
+
+### Native Mobile Development
+- Native mobile application development for **Android and iOS**
+- Platform-specific UI, device capabilities, and app lifecycle handling
+- Performance-focused implementation and maintainable application structure
+
+### MERN Stack Development
+- Full-stack web development with **MongoDB, Express.js, React, and Node.js**
+- REST API development and database integration
+- Responsive React frontends and scalable backend services
+
+## Focus
+
+I combine Flutter, native mobile development, and MERN stack expertise to build complete products from polished interfaces to dependable APIs and data layers.
